@@ -44,7 +44,6 @@ classificator simple
 
 Model | A → W | D→ W | W→ D	| A→ D | D → A | W→ A 
 --- | --- | --- | --- | --- | --- | --- |
-DANN Alexnet Статья | 0.73 |	0.964 | 0.992||||
 DANN Resnet Обзор | 0.826 | 0.978 | 1 | 0.833 | 0.668	| 0.661 |
 ResNet with domain loss | 0.71484| - | - | 0.62708 | 0.63246 | 0.67543 |
 ResNet without domain loss    | 0.77995 |	0.96875 | 0.99583 | 0.79583 | 0.63565 | 0.63175 |
@@ -60,6 +59,5 @@ classificator test5
 
 Model | A → W | D→ W | W→ D	| A→ D | D → A | W→ A 
 --- | --- | --- | --- | --- | --- | --- |
-DANN Alexnet Статья | 0.73 |	0.964 | 0.992||||
 DANN Resnet Обзор | 0.826 | 0.978 | 1 | 0.833 | 0.668	| 0.661 |
 ResNet with domain loss | 0.8503 | 0.9154 | 0.9263 | 0.7902 | 0.6708 | 0.7109 |
