@@ -24,3 +24,42 @@ ResNet without domain loss | 0.7604 | 0.9674 | 0.9911 | 0.7924 | 0.6403 | 0.6317
 ![DANN_W->A](https://raw.githubusercontent.com/ilukyanchikov/DomainAdaptation/experements/experiments/DANN/plots/ex1/w_a.png)
 
 ![DANN_W->D](https://raw.githubusercontent.com/ilukyanchikov/DomainAdaptation/experements/experiments/DANN/plots/ex1/w_d.png)
+
+Model | A → W | D→ W | W→ D	| A→ D | D → A | W→ A 
+--- | --- | --- | --- | --- | --- | --- |
+DANN Resnet Обзор | 0.826 | 0.978 | 1 | 0.833 | 0.668	| 0.661 |
+ResNet 141 freeze with domain loss | 0.71484| - | - | 0.62708 | 0.63246 | 0.67543 |
+ResNet 141 freeze without domain loss | 0.77995 |	0.96875 | 0.99583 | 0.79583 | 0.63565 | 0.63175 |
+ResNet 129 freeze without domain loss | 0.7849 | - | - | - | - | - |
+ResNet 72 freeze without domain loss | 0.7348 | - | - | - | - | - |
+ResNet 0 freeze without domain loss | 0.5443 | - | - | - | - | - |
+
+Описание обучения и модели(Experement 4):
+Resnet50
+classificator simple
+141 layer freeze
+200 epoch
+20 steps per epoch
+32 bs
+
+Model | A → W | D→ W | W→ D	| A→ D | D → A | W→ A 
+--- | --- | --- | --- | --- | --- | --- |
+DANN Alexnet Статья | 0.73 |	0.964 | 0.992||||
+DANN Resnet Обзор | 0.826 | 0.978 | 1 | 0.833 | 0.668	| 0.661 |
+ResNet with domain loss | 0.71484| - | - | 0.62708 | 0.63246 | 0.67543 |
+ResNet without domain loss    | 0.77995 |	0.96875 | 0.99583 | 0.79583 | 0.63565 | 0.63175 |
+
+
+Описание обучения и модели(Experement 5):
+Resnet50
+classificator test5
+141 layer freeze
+200 epoch
+20 steps per epoch
+32 bs
+
+Model | A → W | D→ W | W→ D	| A→ D | D → A | W→ A 
+--- | --- | --- | --- | --- | --- | --- |
+DANN Alexnet Статья | 0.73 |	0.964 | 0.992||||
+DANN Resnet Обзор | 0.826 | 0.978 | 1 | 0.833 | 0.668	| 0.661 |
+ResNet with domain loss | 0.8503 | 0.9154 | 0.9263 | 0.7902 | 0.6708 | 0.7109 |
